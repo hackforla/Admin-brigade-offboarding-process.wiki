@@ -9,3 +9,4 @@ Welcome to the brigade-offboarding-process wiki!
 - Brigade Transfer Agreement
 
 ## Transfer drive
+- Folder: [CFA to CTS transition](https://drive.google.com/drive/folders/1mTsxYKs7C69dWWOotwPIkHQIP6glq516?usp=drive_link)
